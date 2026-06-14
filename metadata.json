@@ -1,0 +1,6 @@
+{
+  "name": "لک تیوی",
+  "description": "پخش زنده تلویزیون و پخش لیست پخش های M3U",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
